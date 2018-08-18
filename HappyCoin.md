@@ -1,0 +1,3 @@
+Welcome to HappyCoin – HAP! This is the coin launching of the valued asset. During the campaign, you will get special offers of amount tailored to you. The launching period is not long so you should take your chance as coming us here. You are encouraged to promote HAP on the platforms of tradings, faucets, airdrops and the like means you may know. We would like to say thank you for your interest in HappyCoin – HAP. Best regards, HAP – HappyCoin Team
+
+HAP – HappyCoin is easy to use at this time and the future. Its value shall be exceptional after great coins in the market.
